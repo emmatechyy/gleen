@@ -33,7 +33,7 @@ function Shell({ status, children, banner }: { status: React.ReactNode; children
       {banner}
       <header className="top">
         <div className="wrap top-row">
-          <p className="wordmark">Gleen</p>
+          <a className="wordmark" href="/">Gleen</a>
           <p className="status">{status}</p>
         </div>
       </header>
@@ -138,9 +138,8 @@ function Workspace({ data }: { data: Exclude<DataMode, { mode: "empty" }> }) {
         <div className="wrap"><strong>Preview with a synthetic price series.</strong> This is not CoinMarketCap data and these are not real results.</div>
       </div>
     ) : undefined}>
-      <section className="intro">
-        <h1>See what a regular crypto buy would have given you in naira, and how the same buy turned out around the world.</h1>
-        <p>The receipt starts in Nigerian naira. Choose a coin, an amount and how often you would buy. Gleen prints what that buy would have given you from the past year of real prices, then repeats the same buy in every other currency it has, measured against naira.</p>
+      <section className="intro intro-short">
+        <h1>Your receipt</h1>
       </section>
 
       <div className="layout">
