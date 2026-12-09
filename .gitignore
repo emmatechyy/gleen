@@ -1,0 +1,11 @@
+node_modules
+.next
+.next-preview
+out
+.env
+.env.*
+!.env.example
+*.log
+next-env.d.ts
+public/series
+*.tsbuildinfo

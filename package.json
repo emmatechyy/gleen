@@ -1,0 +1,28 @@
+{
+  "name": "gleen",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "node scripts/publish-snapshots.mjs",
+    "dev": "next dev",
+    "prebuild": "node scripts/publish-snapshots.mjs",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "fetch": "node scripts/fetch-cmc.mjs"
+  },
+  "dependencies": {
+    "next": "15.5.4",
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  },
+  "devDependencies": {
+    "typescript": "5.9.2",
+    "@types/react": "19.1.12",
+    "@types/react-dom": "19.1.9",
+    "@types/node": "24.3.1",
+    "vitest": "3.2.4"
+  }
+}
