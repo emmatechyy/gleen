@@ -4,6 +4,8 @@ A receipt for the recurring crypto buy you are about to set, priced in the curre
 
 Pick a coin, the currency you are paid in, an amount per buy and a schedule (monthly on payday, the 1st and 15th, or weekly) and a start date. Gleen prints what that schedule would have bought: number of buys, total spent, coin held, average cost, and what the holding is worth at the latest daily close, all in your currency. Below it, the same figures for every other schedule you could have set in advance, on the same yearly budget.
 
+Under the receipt, the same coin, schedule and start are repeated in every saved currency and compared with Nigerian naira. The receipt itself starts in naira. Percentages are each currency's own result; amounts are not converted into naira.
+
 The verdict is one sentence from a split-half check: the best alternative schedule is picked on the earlier half of the months, then tested on the later half. It only counts as a real gap if it is still cheaper there with t >= 2. Otherwise: keep the schedule that matches payday. Gleen never compares against the cheapest day of the month or any other price you could only pick in hindsight.
 
 Not financial advice.

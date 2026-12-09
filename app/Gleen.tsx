@@ -7,6 +7,7 @@ import { WEEKDAYS, ordinal, scheduleKey, simulate, type Schedule, type SimResult
 import { equalBudgetAmount, splitHalfVerdict, MIN_HALF_MONTHS, type Verdict } from "@/lib/verdict";
 import { syntheticSeries } from "@/lib/synthetic";
 import { CURRENCIES, REGIONS, currencyName, startAmount } from "@/lib/currencies";
+import { resultPhrase, vsNaira, worldResults, type WorldRow } from "@/lib/world";
 import { group, longDate, money, monthYear, price, symbol, units } from "@/lib/format";
 
 type Kind = Schedule["kind"];
@@ -64,6 +65,7 @@ function Workspace({ data }: { data: Exclude<DataMode, { mode: "empty" }> }) {
 
   const [series, setSeries] = useState<Series | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
+  const [worldSeries, setWorldSeries] = useState<Series[] | null>(null);
 
   useEffect(() => {
     let live = true;
@@ -95,6 +97,32 @@ function Workspace({ data }: { data: Exclude<DataMode, { mode: "empty" }> }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [series, amount, amountOk, kind, payday, weekday, startClamped, cur, coin]);
 
+  useEffect(() => {
+    let live = true;
+    setWorldSeries(null);
+    if (data.mode === "preview") {
+      setWorldSeries(coinRefs.map((r) => syntheticSeries(r.coin, r.coinName, r.currency, r.currencySign, PREVIEW_RATE[r.currency] ?? 1,
+        r.coin.charCodeAt(0) * 31 + r.coin.length, PREVIEW_START_PRICE[r.coin] ?? 100, r.last)));
+      return;
+    }
+    Promise.all(coinRefs.map((r) => fetch("/series/" + r.file).then((res) => {
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return res.json() as Promise<Series>;
+    })))
+      .then((all) => { if (live) setWorldSeries(all); })
+      .catch(() => { if (live) setWorldSeries([]); });
+    return () => { live = false; };
+    // coinRefs is derived from coin; reload when the coin changes.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [data.mode, coin]);
+
+  const world = useMemo(() => {
+    if (!worldSeries || worldSeries.length === 0) return null;
+    const rows = worldResults(worldSeries.filter((s) => s.coin === coin), schedule, startClamped);
+    return rows.length ? rows : null;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [worldSeries, coin, kind, payday, weekday, startClamped]);
+
   const preview = data.mode === "preview";
   const status = preview
     ? "Synthetic preview prices, not CoinMarketCap data"
@@ -111,8 +139,8 @@ function Workspace({ data }: { data: Exclude<DataMode, { mode: "empty" }> }) {
       </div>
     ) : undefined}>
       <section className="intro">
-        <h1>See what a regular crypto buy would have given you, in the money you are paid in.</h1>
-        <p>Choose a coin, your currency, an amount and how often you would buy. Gleen prints a receipt from the past year of real prices, then checks whether another schedule you could have chosen would have done any better.</p>
+        <h1>See what a regular crypto buy would have given you in naira, and how the same buy turned out around the world.</h1>
+        <p>The receipt starts in Nigerian naira. Choose a coin, an amount and how often you would buy. Gleen prints what that buy would have given you from the past year of real prices, then repeats the same buy in every other currency it has, measured against naira.</p>
       </section>
 
       <div className="layout">
@@ -211,6 +239,19 @@ function Workspace({ data }: { data: Exclude<DataMode, { mode: "empty" }> }) {
           {loadError && <p className="notice">Could not load the saved prices for {coin} in {cur} ({loadError}).</p>}
           {!result && !loadError && <p className="notice">Loading prices for {coin} in {cur}.</p>}
           {result && <Receipt r={result.mine} verdict={result.verdict} series={result.series} preview={preview} />}
+          {result && world && (
+            <WorldCompare
+              rows={world}
+              coinName={result.series.coinName}
+              schedule={schedule}
+              selected={cur}
+              preview={preview}
+              onPick={(next) => {
+                if (Number(amountText.replace(/[,\s]/g, "")) === startAmount(cur)) setAmountText(group(startAmount(next)));
+                setCurrency(next);
+              }}
+            />
+          )}
           {result && <Alternatives mine={result.mine} alts={result.alts} series={result.series} />}
           {result && <Evidence series={result.series} mine={result.mine} credits={data.mode === "cmc" ? data.credits : null} count={refs.length} />}
         </section>
@@ -316,6 +357,68 @@ function Line({ k, v }: { k: string; v: string }) {
 function vsYours(diff: number): string {
   if (Math.abs(diff) < 0.05) return "About the same";
   return Math.abs(diff).toFixed(1) + "% " + (diff < 0 ? "lower" : "higher");
+}
+
+
+function WorldCompare({ rows, coinName, schedule, selected, preview, onPick }: {
+  rows: WorldRow[];
+  coinName: string;
+  schedule: Schedule;
+  selected: string;
+  preview: boolean;
+  onPick: (currency: string) => void;
+}) {
+  const naira = rows.find((r) => r.currency === "NGN");
+  const best = rows[0];
+  const worst = rows[rows.length - 1];
+  const better = naira ? rows.filter((r) => r.currency !== "NGN" && r.pct - naira.pct >= 0.05).length : 0;
+  const others = rows.filter((r) => r.currency !== "NGN").length;
+  const ordered = naira ? [naira, ...rows.filter((r) => r.currency !== "NGN")] : rows;
+
+  return (
+    <section className="block" aria-labelledby="world-h">
+      <h2 id="world-h">The same buy around the world</h2>
+      <p className="block-note">
+        Same {coinName}, same schedule ({howOften(schedule).toLowerCase()}), same start. Each row is that currency&rsquo;s own result, from CoinMarketCap prices in that currency. The percentage is what was left of the money put in, so it does not depend on the amount. Amounts are not converted into naira.
+        {preview ? " These preview prices are synthetic." : ""}
+      </p>
+      {naira && best && worst && (
+        <p className="world-lead">
+          In naira, this buy is {resultPhrase(naira.pct).toLowerCase()}. Across {rows.length} currencies it runs from {resultPhrase(best.pct).toLowerCase()} in the {currencyName(best.currency, best.currencyName)} to {resultPhrase(worst.pct).toLowerCase()} in the {currencyName(worst.currency, worst.currencyName)}.
+          {others > 0 && <> {better} of the other {others} currencies did better than naira.</>}
+        </p>
+      )}
+      <table className="ledger world">
+        <thead>
+          <tr>
+            <th scope="col">Currency</th>
+            <th scope="col" className="num">Result</th>
+            <th scope="col" className="num">Against naira</th>
+          </tr>
+        </thead>
+        <tbody>
+          {ordered.map((row) => {
+            const isNaira = row.currency === "NGN";
+            const isSelected = row.currency === selected;
+            return (
+              <tr key={row.currency} className={isNaira ? "is-mine" : isSelected ? "is-selected" : undefined}>
+                <th scope="row">
+                  <button type="button" className="world-pick" onClick={() => onPick(row.currency)}>
+                    {currencyName(row.currency, row.currencyName)} <span className="code-inline">{row.currency}</span>
+                  </button>
+                  {isNaira && <span className="tag">Naira</span>}
+                  {!isNaira && isSelected && <span className="tag">Receipt</span>}
+                </th>
+                <td className={"num " + (row.pct < 0 ? "is-down" : "is-up")} data-label="Result">{resultPhrase(row.pct)}</td>
+                <td className="num" data-label="Against naira">{!naira ? "\u2014" : isNaira ? "\u2014" : vsNaira(row.pct, naira.pct)}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+      <p className="block-note">Best result first, after the naira row. Choose a currency to print its own receipt.</p>
+    </section>
+  );
 }
 
 function Alternatives({ mine, alts, series }: { mine: SimResult; alts: SimResult[]; series: Series }) {
