@@ -112,7 +112,7 @@ function Workspace({ data }: { data: Exclude<DataMode, { mode: "empty" }> }) {
     ) : undefined}>
       <section className="intro">
         <h1>See what a regular crypto buy would have given you, in the money you are paid in.</h1>
-        <p>Choose a coin, your currency, an amount and how often you would buy. Gleen prints a receipt from the past year of real prices, then checks whether another day of the month would have done any better.</p>
+        <p>Choose a coin, your currency, an amount and how often you would buy. Gleen prints a receipt from the past year of real prices, then checks whether another schedule you could have chosen would have done any better.</p>
       </section>
 
       <div className="layout">
