@@ -6,6 +6,8 @@
   --ink-3: #5c5952;
   --rule: #d3d0c6;
   --accent: #a3301a;
+  --navy: #1c3348;
+  --navy-hover: #27465f;
   --sans: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
 }
@@ -198,10 +200,10 @@ select { appearance: none; background-image: linear-gradient(45deg, transparent 
 .home-hero h1 { margin: 0; font-size: clamp(32px, 4.2vw, 52px); line-height: 1.12; font-weight: 600; letter-spacing: -0.025em; text-wrap: balance; }
 .home-hero p { margin: 18px 0 0; font-size: 19px; line-height: 1.5; color: var(--ink-2); max-width: 36ch; }
 .enter {
-  display: inline-block; margin-top: 32px; background: var(--ink); color: var(--paper);
-  text-decoration: none; font: 600 16px/1 var(--sans); padding: 16px 28px; border: 1px solid var(--ink);
+  display: inline-block; margin-top: 32px; background: var(--navy); color: var(--paper);
+  text-decoration: none; font: 600 16px/1 var(--sans); padding: 16px 28px; border: 1px solid var(--navy);
 }
-.enter:hover { background: #2a2926; }
+.enter:hover { background: var(--navy-hover); border-color: var(--navy-hover); }
 .enter:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 
 .how-home { padding: 40px 0 16px; max-width: 720px; }
