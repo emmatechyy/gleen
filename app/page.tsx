@@ -1,18 +1,22 @@
 import Link from "next/link";
+import Logo from "./Logo";
 
 export default function HomePage() {
   return (
     <>
       <header className="top">
         <div className="wrap top-row">
-          <p className="wordmark">Gleen</p>
+          <Link className="wordmark" href="/" aria-label="Gleen, home"><Logo /></Link>
         </div>
       </header>
       <main className="wrap home">
         <section className="home-hero">
           <h1>A receipt for a regular crypto buy.</h1>
           <p>See what it would have given you in naira, and around the world.</p>
-          <Link className="enter" href="/receipt">Enter</Link>
+          <div className="actions">
+            <Link className="enter" href="/receipt">Enter</Link>
+            <Link className="quiet" href="/resources">Resources</Link>
+          </div>
         </section>
 
         <section className="how-home" aria-labelledby="how-h">

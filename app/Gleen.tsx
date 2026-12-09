@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import Logo from "./Logo";
 import { PREVIEW_START_PRICE, type DataMode, type SeriesRef } from "@/lib/refs";
 import type { Series } from "@/lib/types";
 import { WEEKDAYS, ordinal, scheduleKey, simulate, type Schedule, type SimResult } from "@/lib/schedule";
@@ -33,8 +34,9 @@ function Shell({ status, children, banner }: { status: React.ReactNode; children
       {banner}
       <header className="top">
         <div className="wrap top-row">
-          <a className="wordmark" href="/">Gleen</a>
+          <a className="wordmark" href="/" aria-label="Gleen, home"><Logo /></a>
           <p className="status">{status}</p>
+          <nav className="top-nav" aria-label="Pages"><a href="/resources">Resources</a></nav>
         </div>
       </header>
       <main className="wrap">{children}</main>
