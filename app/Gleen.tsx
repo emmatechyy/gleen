@@ -39,7 +39,8 @@ function Shell({ status, children, banner }: { status: React.ReactNode; children
 
 function Workspace({ data }: { data: Exclude<DataMode, { mode: "empty" }> }) {
   const refs = data.refs;
-  const coins = uniq(refs.map((r) => r.coin));
+  const ORDER = ["BTC", "ETH", "SOL", "BNB", "XRP"];
+  const coins = uniq(refs.map((r) => r.coin)).sort((a, b) => (ORDER.indexOf(a) + 99) % 99 - (ORDER.indexOf(b) + 99) % 99 || a.localeCompare(b));
   const [coin, setCoin] = useState(coins[0]);
   const currencies = refs.filter((r) => r.coin === coin).map((r) => r.currency);
   const [currency, setCurrency] = useState(currencies.includes("NGN") ? "NGN" : currencies[0]);
@@ -172,7 +173,7 @@ function Workspace({ data }: { data: Exclude<DataMode, { mode: "empty" }> }) {
           <div className="field">
             <label htmlFor="start">Starting</label>
             <input id="start" type="date" value={startClamped} min={ref.first} max={ref.last} onChange={(e) => e.target.value && setStart(e.target.value)} />
-            <p className="hint">History for {coin}/{cur} runs {longDate(ref.first)} to {longDate(ref.last)}.</p>
+            <p className="hint">History for {coin}/{cur} runs {longDate(ref.first)} to {longDate(ref.last)}, the most the Basic CoinMarketCap plan allows (about 12 months).</p>
           </div>
         </form>
 
@@ -240,9 +241,12 @@ function Receipt({ r, verdict, series, preview }: { r: SimResult; verdict: Verdi
       </dl>
       <hr className="r-rule r-double" />
       <section className="verdict" aria-label="Verdict">
-        <p className="verdict-label">{verdict.kind === "switch" ? "Verdict: a schedule did better, and it held" : "Verdict: keep your payday"}</p>
+        <p className="verdict-label">{verdict.kind === "switch" ? "Verdict: a schedule did better, and it held" : verdict.kind === "limited" ? "Verdict: keep your payday (limited check)" : "Verdict: keep your payday"}</p>
         <p className="verdict-text">{verdict.text}</p>
-        {verdict.kind !== "short" && (
+        {verdict.kind === "limited" && (
+          <p className="verdict-method">Limited check: the history here is about one year, split into the earlier {verdict.early.months} and later {verdict.late.months} months. The full rule needs 12 months in each half, so this is reported for information and never counts as an edge.</p>
+        )}
+        {(verdict.kind === "keep" || verdict.kind === "switch") && (
           <p className="verdict-method">Split-half check: the best alternative was picked on the earlier {verdict.early.months} months and tested on the later {verdict.late.months}. A gap counts only if it is still there later with t of 2 or more.</p>
         )}
       </section>
@@ -258,7 +262,7 @@ function Line({ k, v }: { k: string; v: string }) {
 
 function Alternatives({ mine, alts, verdict, series }: { mine: SimResult; alts: SimResult[]; verdict: Verdict; series: Series }) {
   const cur = series.currency;
-  const bestKey = verdict.kind === "short" ? null : scheduleKey(verdict.best);
+  const bestKey = verdict.kind === "short" || verdict.kind === "limited" ? null : scheduleKey(verdict.best);
   return (
     <section className="block" aria-labelledby="alts-h">
       <h2 id="alts-h">Schedules you could have set instead</h2>

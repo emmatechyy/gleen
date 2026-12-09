@@ -65,11 +65,14 @@ export function buyPhrase(s: Schedule): string {
 
 export type Verdict =
   | { kind: "short"; text: string; monthsNeeded: number; months: number }
+  | { kind: "limited"; text: string; best: Schedule; early: PairStats; late: PairStats }
   | { kind: "keep"; text: string; best: Schedule; early: PairStats; late: PairStats }
   | { kind: "switch"; text: string; best: Schedule; early: PairStats; late: PairStats };
 
-/** Minimum months in each half before the split test is run. */
+/** Months in each half needed for the full split-half check. */
 export const MIN_HALF_MONTHS = 12;
+/** Months in each half needed for the limited, report-only check (about one year of history). */
+export const MIN_LIMITED_HALF_MONTHS = 5;
 /** t threshold for "more than chance" on the later half. */
 export const T_THRESHOLD = 2;
 
@@ -86,7 +89,7 @@ export function splitHalfVerdict(days: Day[], chosen: Schedule, start: string, e
   const chosenM = monthlyLogPrice(base);
   const months = [...chosenM.keys()].sort();
   const half = Math.floor(months.length / 2);
-  if (half < MIN_HALF_MONTHS) {
+  if (half < MIN_LIMITED_HALF_MONTHS) {
     return {
       kind: "short", months: months.length, monthsNeeded: MIN_HALF_MONTHS * 2,
       text: "Not enough history to test: " + months.length + " months of buys, and the split check needs " + MIN_HALF_MONTHS * 2 + ". Keep the day that matches payday.",
@@ -105,6 +108,16 @@ export function splitHalfVerdict(days: Day[], chosen: Schedule, start: string, e
   const b = best!;
   const lateSt = pairStats(chosenM, b.m, late);
   const keepName = keepPhrase(chosen);
+  if (half < MIN_HALF_MONTHS) {
+    // About a year of history: report the split, never call an edge.
+    const dir = (s: PairStats) => fmtPct(s.pct) + (s.mean >= 0 ? " cheaper" : " dearer");
+    const head = "Keep " + keepName + ". Only " + months.length + " months of buys exist, so this check is limited and cannot show a reliable timing edge. ";
+    const tail = b.st.mean <= 0
+      ? "In the first " + early.length + " months no other schedule paid less than yours, so there was nothing to carry into the last " + late.length + "."
+      : "In the first " + early.length + " months the cheapest alternative, " + buyPhrase(b.s) + ", paid " + fmtPct(b.st.pct) + " less than yours; in the last " + late.length + " it paid " + fmtPct(lateSt.pct) + (lateSt.mean >= 0 ? " less" : " more") + " (t = " + lateSt.t.toFixed(1) + ").";
+    void dir;
+    return { kind: "limited", best: b.s, early: b.st, late: lateSt, text: head + tail };
+  }
   const mineBuy = buyPhrase(chosen);
   const alt = buyPhrase(b.s);
   if (b.st.mean > 0 && lateSt.mean > 0 && lateSt.t >= T_THRESHOLD) {

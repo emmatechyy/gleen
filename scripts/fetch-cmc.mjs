@@ -21,7 +21,8 @@ function arg(name, def) {
 }
 const COINS = arg("coins", "BTC,ETH,SOL,BNB,XRP").split(",");
 const CURRENCIES = arg("currencies", "USD,NGN,EUR,GBP,KES,ZAR").split(",");
-const START = arg("start", "2017-01-01");
+// Basic plan: v5 daily history reaches back about 12 months (time_start 2025-12-09 works from 2026-12-09; one day earlier is a 403, error 1006).
+const START = arg("start", "2025-12-09");
 
 if (!KEY) {
   console.error("No API key in CMC_PRO_API_KEY, CMC_API_KEY or COINMARKETCAP_API_KEY. Nothing fetched.");
@@ -76,7 +77,7 @@ for (const sym of COINS) {
   for (const cur of CURRENCIES) {
     const f = fiatBySym.get(cur);
     if (!f) { manifest.missing.push({ coin: sym, currency: cur, reason: "not in /v1/fiat/map" }); continue; }
-    const params = { id: String(coin.id), interval: "1d", time_start: START, count: "10000", convert_id: String(f.id) };
+    const params = { id: String(coin.id), interval: "1d", time_start: START, count: "400", convert_id: String(f.id) };
     const r = await call("/v5/cryptocurrency/ohlcv/historical", params);
     const rows = Array.isArray(r.body.data) ? r.body.data : [];
     await save("data/raw/" + sym + "-" + cur + ".json", { request: r.entry, response: r.body });

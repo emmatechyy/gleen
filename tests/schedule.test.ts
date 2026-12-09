@@ -112,8 +112,15 @@ describe("split-half verdict", () => {
       expect(v.late.pct).toBeGreaterThan(3);
     }
   });
+  it("only reports, and never calls an edge, with about one year of history", () => {
+    const days = synthDays({ start: "2025-12-09", end: "2026-12-08", startPrice: 100, seed: 42, flat: true, vol: 0.03, weekdayBias: { 1: 0.9 } });
+    const v = splitHalfVerdict(days, { kind: "monthly", day: 25 }, "2025-12-09");
+    expect(v.kind).toBe("limited");
+    expect(v.text.startsWith("Keep the 25th.")).toBe(true);
+    expect(v.text).toContain("cannot show a reliable timing edge");
+  });
   it("does not run the test on short history", () => {
-    const days = flatDays("2024-01-01", "2025-06-30");
+    const days = flatDays("2024-01-01", "2024-07-15");
     expect(splitHalfVerdict(days, { kind: "monthly", day: 25 }, "2024-01-01").kind).toBe("short");
   });
   it("ignores an edge that only existed in the earlier half", () => {
