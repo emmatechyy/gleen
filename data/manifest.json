@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-09T08:41:39.504Z",
+ "fetchedAt": "2026-12-09T08:47:55.991Z",
  "start": "2025-12-09",
  "series": [
   {
@@ -241,547 +241,3586 @@
    "first": "2025-12-09",
    "last": "2026-12-08",
    "credits": 4
+  },
+  {
+   "coin": "BTC",
+   "currency": "INR",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BTC",
+   "currency": "BRL",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BTC",
+   "currency": "JPY",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BTC",
+   "currency": "CAD",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BTC",
+   "currency": "AUD",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BTC",
+   "currency": "MXN",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BTC",
+   "currency": "PHP",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BTC",
+   "currency": "IDR",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BTC",
+   "currency": "TRY",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BTC",
+   "currency": "AED",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BTC",
+   "currency": "CHF",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BTC",
+   "currency": "CNY",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BTC",
+   "currency": "SGD",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BTC",
+   "currency": "GHS",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BTC",
+   "currency": "EGP",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BTC",
+   "currency": "PKR",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BTC",
+   "currency": "ARS",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BTC",
+   "currency": "KRW",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "ETH",
+   "currency": "INR",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "ETH",
+   "currency": "BRL",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "ETH",
+   "currency": "JPY",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "ETH",
+   "currency": "CAD",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "ETH",
+   "currency": "AUD",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "ETH",
+   "currency": "MXN",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "ETH",
+   "currency": "PHP",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "ETH",
+   "currency": "IDR",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "ETH",
+   "currency": "TRY",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "ETH",
+   "currency": "AED",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "ETH",
+   "currency": "CHF",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "ETH",
+   "currency": "CNY",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "ETH",
+   "currency": "SGD",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "ETH",
+   "currency": "GHS",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "ETH",
+   "currency": "EGP",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "ETH",
+   "currency": "PKR",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "ETH",
+   "currency": "ARS",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "ETH",
+   "currency": "KRW",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "SOL",
+   "currency": "INR",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "SOL",
+   "currency": "BRL",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "SOL",
+   "currency": "JPY",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "SOL",
+   "currency": "CAD",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "SOL",
+   "currency": "AUD",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "SOL",
+   "currency": "MXN",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "SOL",
+   "currency": "PHP",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "SOL",
+   "currency": "IDR",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "SOL",
+   "currency": "TRY",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "SOL",
+   "currency": "AED",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "SOL",
+   "currency": "CHF",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "SOL",
+   "currency": "CNY",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "SOL",
+   "currency": "SGD",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "SOL",
+   "currency": "GHS",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "SOL",
+   "currency": "EGP",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "SOL",
+   "currency": "PKR",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "SOL",
+   "currency": "ARS",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "SOL",
+   "currency": "KRW",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BNB",
+   "currency": "INR",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BNB",
+   "currency": "BRL",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BNB",
+   "currency": "JPY",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BNB",
+   "currency": "CAD",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BNB",
+   "currency": "AUD",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BNB",
+   "currency": "MXN",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BNB",
+   "currency": "PHP",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BNB",
+   "currency": "IDR",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BNB",
+   "currency": "TRY",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BNB",
+   "currency": "AED",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BNB",
+   "currency": "CHF",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BNB",
+   "currency": "CNY",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BNB",
+   "currency": "SGD",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BNB",
+   "currency": "GHS",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BNB",
+   "currency": "EGP",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BNB",
+   "currency": "PKR",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BNB",
+   "currency": "ARS",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "BNB",
+   "currency": "KRW",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "XRP",
+   "currency": "INR",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "XRP",
+   "currency": "BRL",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "XRP",
+   "currency": "JPY",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "XRP",
+   "currency": "CAD",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "XRP",
+   "currency": "AUD",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "XRP",
+   "currency": "MXN",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "XRP",
+   "currency": "PHP",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "XRP",
+   "currency": "IDR",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "XRP",
+   "currency": "TRY",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "XRP",
+   "currency": "AED",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "XRP",
+   "currency": "CHF",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "XRP",
+   "currency": "CNY",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "XRP",
+   "currency": "SGD",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "XRP",
+   "currency": "GHS",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "XRP",
+   "currency": "EGP",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "XRP",
+   "currency": "PKR",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "XRP",
+   "currency": "ARS",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
+  },
+  {
+   "coin": "XRP",
+   "currency": "KRW",
+   "rows": 365,
+   "first": "2025-12-09",
+   "last": "2026-12-08",
+   "credits": 4
   }
  ],
  "missing": [],
- "totalCredits": 121,
- "calls": [
+ "totalCredits": 483,
+ "runs": [
   {
-   "method": "GET",
-   "endpoint": "/v1/fiat/map",
-   "params": {
-    "include_metals": "false"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:39.282Z",
-   "creditCount": 1,
-   "elapsedMs": 3,
-   "errorCode": 0,
-   "errorMessage": null
+   "fetchedAt": "2026-12-09T08:41:39.504Z",
+   "start": "2025-12-09",
+   "credits": 121,
+   "calls": [
+    {
+     "method": "GET",
+     "endpoint": "/v1/fiat/map",
+     "params": {
+      "include_metals": "false"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:39.282Z",
+     "creditCount": 1,
+     "elapsedMs": 3,
+     "errorCode": 0,
+     "errorMessage": null
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v1/cryptocurrency/map",
+     "params": {
+      "symbol": "BTC,ETH,SOL,BNB,XRP",
+      "listing_status": "active"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:39.501Z",
+     "creditCount": 0,
+     "elapsedMs": 2,
+     "errorCode": 0,
+     "errorMessage": null
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2781"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:39.772Z",
+     "creditCount": 4,
+     "elapsedMs": 24,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2819"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:40.108Z",
+     "creditCount": 4,
+     "elapsedMs": 71,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2790"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:40.434Z",
+     "creditCount": 4,
+     "elapsedMs": 67,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2791"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:40.787Z",
+     "creditCount": 4,
+     "elapsedMs": 95,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "3547"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:41.214Z",
+     "creditCount": 4,
+     "elapsedMs": 163,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2812"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:41.597Z",
+     "creditCount": 4,
+     "elapsedMs": 121,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2781"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:41.873Z",
+     "creditCount": 4,
+     "elapsedMs": 26,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2819"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:42.579Z",
+     "creditCount": 4,
+     "elapsedMs": 444,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2790"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:42.948Z",
+     "creditCount": 4,
+     "elapsedMs": 111,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2791"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:43.316Z",
+     "creditCount": 4,
+     "elapsedMs": 110,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "3547"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:43.718Z",
+     "creditCount": 4,
+     "elapsedMs": 144,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2812"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:44.065Z",
+     "creditCount": 4,
+     "elapsedMs": 90,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2781"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:44.336Z",
+     "creditCount": 4,
+     "elapsedMs": 24,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2819"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:44.696Z",
+     "creditCount": 4,
+     "elapsedMs": 100,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2790"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:45.007Z",
+     "creditCount": 4,
+     "elapsedMs": 56,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2791"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:45.377Z",
+     "creditCount": 4,
+     "elapsedMs": 115,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "3547"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:45.714Z",
+     "creditCount": 4,
+     "elapsedMs": 78,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2812"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:46.088Z",
+     "creditCount": 4,
+     "elapsedMs": 87,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2781"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:46.456Z",
+     "creditCount": 4,
+     "elapsedMs": 121,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2819"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:46.824Z",
+     "creditCount": 4,
+     "elapsedMs": 94,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2790"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:47.163Z",
+     "creditCount": 4,
+     "elapsedMs": 78,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2791"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:47.508Z",
+     "creditCount": 4,
+     "elapsedMs": 89,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "3547"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:47.870Z",
+     "creditCount": 4,
+     "elapsedMs": 101,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2812"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:48.216Z",
+     "creditCount": 4,
+     "elapsedMs": 89,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2781"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:48.526Z",
+     "creditCount": 4,
+     "elapsedMs": 59,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2819"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:48.881Z",
+     "creditCount": 4,
+     "elapsedMs": 96,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2790"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:49.207Z",
+     "creditCount": 4,
+     "elapsedMs": 72,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2791"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:49.551Z",
+     "creditCount": 4,
+     "elapsedMs": 86,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "3547"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:49.890Z",
+     "creditCount": 4,
+     "elapsedMs": 83,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2812"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:41:50.277Z",
+     "creditCount": 4,
+     "elapsedMs": 131,
+     "errorCode": "0",
+     "errorMessage": ""
+    }
+   ]
   },
   {
-   "method": "GET",
-   "endpoint": "/v1/cryptocurrency/map",
-   "params": {
-    "symbol": "BTC,ETH,SOL,BNB,XRP",
-    "listing_status": "active"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:39.501Z",
-   "creditCount": 0,
-   "elapsedMs": 2,
-   "errorCode": 0,
-   "errorMessage": null
+   "fetchedAt": "2026-12-09T08:46:03.899Z",
+   "start": "2025-12-09",
+   "credits": 193,
+   "calls": [
+    {
+     "method": "GET",
+     "endpoint": "/v1/fiat/map",
+     "params": {
+      "include_metals": "false"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:03.658Z",
+     "creditCount": 1,
+     "elapsedMs": 3,
+     "errorCode": 0,
+     "errorMessage": null
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v1/cryptocurrency/map",
+     "params": {
+      "symbol": "BTC,ETH,SOL,BNB,XRP",
+      "listing_status": "active"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:03.897Z",
+     "creditCount": 0,
+     "elapsedMs": 2,
+     "errorCode": 0,
+     "errorMessage": null
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2796"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:04.259Z",
+     "creditCount": 4,
+     "elapsedMs": 77,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2783"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:04.643Z",
+     "creditCount": 4,
+     "elapsedMs": 98,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2797"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:05.047Z",
+     "creditCount": 4,
+     "elapsedMs": 115,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2784"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:05.446Z",
+     "creditCount": 4,
+     "elapsedMs": 116,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2782"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:05.820Z",
+     "creditCount": 4,
+     "elapsedMs": 89,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2799"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:06.210Z",
+     "creditCount": 4,
+     "elapsedMs": 104,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2803"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:06.592Z",
+     "creditCount": 4,
+     "elapsedMs": 101,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2794"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:07.023Z",
+     "creditCount": 4,
+     "elapsedMs": 143,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2810"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:07.411Z",
+     "creditCount": 4,
+     "elapsedMs": 101,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2813"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:07.821Z",
+     "creditCount": 4,
+     "elapsedMs": 127,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2785"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:08.254Z",
+     "creditCount": 4,
+     "elapsedMs": 149,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2787"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:08.638Z",
+     "creditCount": 4,
+     "elapsedMs": 99,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2808"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:09.021Z",
+     "creditCount": 4,
+     "elapsedMs": 97,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "3540"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:09.427Z",
+     "creditCount": 4,
+     "elapsedMs": 118,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "3538"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:09.849Z",
+     "creditCount": 4,
+     "elapsedMs": 133,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2804"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:10.222Z",
+     "creditCount": 4,
+     "elapsedMs": 88,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2821"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:10.610Z",
+     "creditCount": 4,
+     "elapsedMs": 98,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2798"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:10.985Z",
+     "creditCount": 4,
+     "elapsedMs": 83,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2796"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:11.389Z",
+     "creditCount": 4,
+     "elapsedMs": 119,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2783"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:11.781Z",
+     "creditCount": 4,
+     "elapsedMs": 109,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2797"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:12.183Z",
+     "creditCount": 4,
+     "elapsedMs": 117,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2784"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:12.559Z",
+     "creditCount": 4,
+     "elapsedMs": 96,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2782"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:12.944Z",
+     "creditCount": 4,
+     "elapsedMs": 104,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2799"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:13.326Z",
+     "creditCount": 4,
+     "elapsedMs": 99,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2803"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:13.690Z",
+     "creditCount": 4,
+     "elapsedMs": 78,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2794"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:14.092Z",
+     "creditCount": 4,
+     "elapsedMs": 113,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2810"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:14.484Z",
+     "creditCount": 4,
+     "elapsedMs": 109,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2813"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:14.893Z",
+     "creditCount": 4,
+     "elapsedMs": 123,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2785"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:15.257Z",
+     "creditCount": 4,
+     "elapsedMs": 78,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2787"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:15.656Z",
+     "creditCount": 4,
+     "elapsedMs": 106,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2808"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:16.079Z",
+     "creditCount": 4,
+     "elapsedMs": 141,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "3540"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:16.435Z",
+     "creditCount": 4,
+     "elapsedMs": 72,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "3538"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:16.818Z",
+     "creditCount": 4,
+     "elapsedMs": 95,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2804"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:17.176Z",
+     "creditCount": 4,
+     "elapsedMs": 74,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2821"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:17.597Z",
+     "creditCount": 4,
+     "elapsedMs": 122,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1027",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2798"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:17.959Z",
+     "creditCount": 4,
+     "elapsedMs": 76,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2796"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:18.392Z",
+     "creditCount": 4,
+     "elapsedMs": 88,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2783"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:18.795Z",
+     "creditCount": 4,
+     "elapsedMs": 120,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2797"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:19.288Z",
+     "creditCount": 4,
+     "elapsedMs": 102,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2784"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:19.876Z",
+     "creditCount": 4,
+     "elapsedMs": 148,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2782"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:20.219Z",
+     "creditCount": 4,
+     "elapsedMs": 65,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2799"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:20.601Z",
+     "creditCount": 4,
+     "elapsedMs": 100,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2803"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:20.966Z",
+     "creditCount": 4,
+     "elapsedMs": 82,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2794"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:21.337Z",
+     "creditCount": 4,
+     "elapsedMs": 87,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2810"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:21.708Z",
+     "creditCount": 4,
+     "elapsedMs": 88,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2813"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:22.075Z",
+     "creditCount": 4,
+     "elapsedMs": 83,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2785"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:22.455Z",
+     "creditCount": 4,
+     "elapsedMs": 87,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2787"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:46:22.827Z",
+     "creditCount": 4,
+     "elapsedMs": 87,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2808"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:23.070Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "3540"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:23.315Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "3538"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:23.552Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2804"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:23.790Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2821"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:24.029Z",
+     "creditCount": 0,
+     "elapsedMs": 1,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2798"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:24.271Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2796"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:24.508Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2783"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:24.750Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2797"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:24.989Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2784"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:25.227Z",
+     "creditCount": 0,
+     "elapsedMs": 1,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2782"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:25.469Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2799"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:25.709Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2803"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:25.945Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2794"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:26.183Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2810"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:26.423Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2813"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:26.663Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2785"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:26.899Z",
+     "creditCount": 0,
+     "elapsedMs": 1,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2787"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:27.135Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2808"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:27.373Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "3540"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:27.612Z",
+     "creditCount": 0,
+     "elapsedMs": 1,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "3538"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:27.857Z",
+     "creditCount": 0,
+     "elapsedMs": 1,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2804"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:28.097Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2821"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:28.337Z",
+     "creditCount": 0,
+     "elapsedMs": 1,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2798"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:28.575Z",
+     "creditCount": 0,
+     "elapsedMs": 1,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2796"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:28.815Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2783"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:29.051Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2797"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:29.290Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2784"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:29.531Z",
+     "creditCount": 0,
+     "elapsedMs": 1,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2782"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:29.771Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2799"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:30.006Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2803"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:30.247Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2794"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:30.490Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2810"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:30.729Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2813"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:30.969Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2785"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:31.208Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2787"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:31.448Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2808"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:31.686Z",
+     "creditCount": 0,
+     "elapsedMs": 1,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "3540"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:31.925Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "3538"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:32.162Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2804"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:32.401Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2821"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:32.638Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2798"
+     },
+     "httpStatus": 429,
+     "fetchedAt": "2026-12-09T08:46:32.877Z",
+     "creditCount": 0,
+     "elapsedMs": 0,
+     "errorCode": "1008",
+     "errorMessage": "You've exceeded your API Key's HTTP request rate limit. Rate limits reset every minute."
+    }
+   ]
   },
   {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "1",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2781"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:39.772Z",
-   "creditCount": 4,
-   "elapsedMs": 24,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "1",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2819"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:40.108Z",
-   "creditCount": 4,
-   "elapsedMs": 71,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "1",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2790"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:40.434Z",
-   "creditCount": 4,
-   "elapsedMs": 67,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "1",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2791"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:40.787Z",
-   "creditCount": 4,
-   "elapsedMs": 95,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "1",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "3547"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:41.214Z",
-   "creditCount": 4,
-   "elapsedMs": 163,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "1",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2812"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:41.597Z",
-   "creditCount": 4,
-   "elapsedMs": 121,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "1027",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2781"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:41.873Z",
-   "creditCount": 4,
-   "elapsedMs": 26,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "1027",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2819"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:42.579Z",
-   "creditCount": 4,
-   "elapsedMs": 444,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "1027",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2790"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:42.948Z",
-   "creditCount": 4,
-   "elapsedMs": 111,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "1027",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2791"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:43.316Z",
-   "creditCount": 4,
-   "elapsedMs": 110,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "1027",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "3547"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:43.718Z",
-   "creditCount": 4,
-   "elapsedMs": 144,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "1027",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2812"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:44.065Z",
-   "creditCount": 4,
-   "elapsedMs": 90,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "5426",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2781"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:44.336Z",
-   "creditCount": 4,
-   "elapsedMs": 24,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "5426",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2819"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:44.696Z",
-   "creditCount": 4,
-   "elapsedMs": 100,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "5426",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2790"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:45.007Z",
-   "creditCount": 4,
-   "elapsedMs": 56,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "5426",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2791"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:45.377Z",
-   "creditCount": 4,
-   "elapsedMs": 115,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "5426",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "3547"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:45.714Z",
-   "creditCount": 4,
-   "elapsedMs": 78,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "5426",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2812"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:46.088Z",
-   "creditCount": 4,
-   "elapsedMs": 87,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "1839",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2781"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:46.456Z",
-   "creditCount": 4,
-   "elapsedMs": 121,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "1839",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2819"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:46.824Z",
-   "creditCount": 4,
-   "elapsedMs": 94,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "1839",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2790"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:47.163Z",
-   "creditCount": 4,
-   "elapsedMs": 78,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "1839",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2791"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:47.508Z",
-   "creditCount": 4,
-   "elapsedMs": 89,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "1839",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "3547"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:47.870Z",
-   "creditCount": 4,
-   "elapsedMs": 101,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "1839",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2812"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:48.216Z",
-   "creditCount": 4,
-   "elapsedMs": 89,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "52",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2781"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:48.526Z",
-   "creditCount": 4,
-   "elapsedMs": 59,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "52",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2819"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:48.881Z",
-   "creditCount": 4,
-   "elapsedMs": 96,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "52",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2790"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:49.207Z",
-   "creditCount": 4,
-   "elapsedMs": 72,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "52",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2791"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:49.551Z",
-   "creditCount": 4,
-   "elapsedMs": 86,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "52",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "3547"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:49.890Z",
-   "creditCount": 4,
-   "elapsedMs": 83,
-   "errorCode": "0",
-   "errorMessage": ""
-  },
-  {
-   "method": "GET",
-   "endpoint": "/v5/cryptocurrency/ohlcv/historical",
-   "params": {
-    "id": "52",
-    "interval": "1d",
-    "time_start": "2025-12-09",
-    "count": "400",
-    "convert_id": "2812"
-   },
-   "httpStatus": 200,
-   "fetchedAt": "2026-12-09T08:41:50.277Z",
-   "creditCount": 4,
-   "elapsedMs": 131,
-   "errorCode": "0",
-   "errorMessage": ""
+   "fetchedAt": "2026-12-09T08:47:55.991Z",
+   "start": "2025-12-09",
+   "credits": 169,
+   "calls": [
+    {
+     "method": "GET",
+     "endpoint": "/v1/fiat/map",
+     "params": {
+      "include_metals": "false"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:47:54.387Z",
+     "creditCount": 1,
+     "elapsedMs": 3,
+     "errorCode": 0,
+     "errorMessage": null
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v1/cryptocurrency/map",
+     "params": {
+      "symbol": "BTC,ETH,SOL,BNB,XRP",
+      "listing_status": "active"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:47:55.990Z",
+     "creditCount": 0,
+     "elapsedMs": 1,
+     "errorCode": 0,
+     "errorMessage": null
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2808"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:47:57.713Z",
+     "creditCount": 4,
+     "elapsedMs": 80,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "3540"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:47:59.478Z",
+     "creditCount": 4,
+     "elapsedMs": 133,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "3538"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:01.199Z",
+     "creditCount": 4,
+     "elapsedMs": 86,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2804"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:02.932Z",
+     "creditCount": 4,
+     "elapsedMs": 89,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2821"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:04.667Z",
+     "creditCount": 4,
+     "elapsedMs": 87,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "5426",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2798"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:06.410Z",
+     "creditCount": 4,
+     "elapsedMs": 105,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2796"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:08.127Z",
+     "creditCount": 4,
+     "elapsedMs": 81,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2783"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:09.883Z",
+     "creditCount": 4,
+     "elapsedMs": 115,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2797"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:11.705Z",
+     "creditCount": 4,
+     "elapsedMs": 142,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2784"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:13.424Z",
+     "creditCount": 4,
+     "elapsedMs": 81,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2782"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:15.140Z",
+     "creditCount": 4,
+     "elapsedMs": 83,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2799"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:16.859Z",
+     "creditCount": 4,
+     "elapsedMs": 80,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2803"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:18.583Z",
+     "creditCount": 4,
+     "elapsedMs": 89,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2794"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:20.335Z",
+     "creditCount": 4,
+     "elapsedMs": 112,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2810"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:22.143Z",
+     "creditCount": 4,
+     "elapsedMs": 124,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2813"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:23.857Z",
+     "creditCount": 4,
+     "elapsedMs": 80,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2785"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:25.563Z",
+     "creditCount": 4,
+     "elapsedMs": 71,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2787"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:27.310Z",
+     "creditCount": 4,
+     "elapsedMs": 109,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2808"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:29.034Z",
+     "creditCount": 4,
+     "elapsedMs": 89,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "3540"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:30.797Z",
+     "creditCount": 4,
+     "elapsedMs": 123,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "3538"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:32.513Z",
+     "creditCount": 4,
+     "elapsedMs": 80,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2804"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:34.244Z",
+     "creditCount": 4,
+     "elapsedMs": 94,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2821"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:36.190Z",
+     "creditCount": 4,
+     "elapsedMs": 305,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "1839",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2798"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:37.917Z",
+     "creditCount": 4,
+     "elapsedMs": 87,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2796"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:39.986Z",
+     "creditCount": 4,
+     "elapsedMs": 435,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2783"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:41.762Z",
+     "creditCount": 4,
+     "elapsedMs": 108,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2797"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:43.491Z",
+     "creditCount": 4,
+     "elapsedMs": 95,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2784"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:45.203Z",
+     "creditCount": 4,
+     "elapsedMs": 79,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2782"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:46.952Z",
+     "creditCount": 4,
+     "elapsedMs": 115,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2799"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:48.691Z",
+     "creditCount": 4,
+     "elapsedMs": 105,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2803"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:50.393Z",
+     "creditCount": 4,
+     "elapsedMs": 68,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2794"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:52.184Z",
+     "creditCount": 4,
+     "elapsedMs": 88,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2810"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:53.912Z",
+     "creditCount": 4,
+     "elapsedMs": 95,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2813"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:55.713Z",
+     "creditCount": 4,
+     "elapsedMs": 172,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2785"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:57.418Z",
+     "creditCount": 4,
+     "elapsedMs": 67,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2787"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:48:59.157Z",
+     "creditCount": 4,
+     "elapsedMs": 75,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2808"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:49:00.873Z",
+     "creditCount": 4,
+     "elapsedMs": 84,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "3540"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:49:02.588Z",
+     "creditCount": 4,
+     "elapsedMs": 86,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "3538"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:49:04.344Z",
+     "creditCount": 4,
+     "elapsedMs": 125,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2804"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:49:06.062Z",
+     "creditCount": 4,
+     "elapsedMs": 82,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2821"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:49:07.821Z",
+     "creditCount": 4,
+     "elapsedMs": 124,
+     "errorCode": "0",
+     "errorMessage": ""
+    },
+    {
+     "method": "GET",
+     "endpoint": "/v5/cryptocurrency/ohlcv/historical",
+     "params": {
+      "id": "52",
+      "interval": "1d",
+      "time_start": "2025-12-09",
+      "count": "400",
+      "convert_id": "2798"
+     },
+     "httpStatus": 200,
+     "fetchedAt": "2026-12-09T08:49:09.563Z",
+     "creditCount": 4,
+     "elapsedMs": 75,
+     "errorCode": "0",
+     "errorMessage": ""
+    }
+   ]
   }
  ]
 }

@@ -20,7 +20,7 @@ Prices come from the CoinMarketCap API:
 
 Each 1d candle is 10 values: open, high, low, close, volume, market cap, openTime, highTime, lowTime, closeTime. Buys fill at the UTC daily **open** of the scheduled date (a price a scheduled buy could actually get). Holdings are valued at the latest **close**. lowTime is shown only as "when the daily low printed" and never used as a fill price. A missing candle rolls forward up to 3 days; a payday of 29-31 buys on the last day of shorter months.
 
-**Status: no history has been fetched yet**, because no API key was available on the build machine. The production build therefore shows an empty "receipt not printed" state instead of numbers.
+**Status:** real snapshots are saved for BTC, ETH, SOL, BNB and XRP in 24 currencies (USD, NGN, EUR, GBP, KES, ZAR, INR, BRL, JPY, CAD, AUD, MXN, PHP, IDR, TRY, AED, CHF, CNY, SGD, GHS, EGP, PKR, ARS, KRW): 120 series of 365 daily candles, 9 Dec 2025 to 8 Dec 2026, 483 API credits across three fetch runs. The key is on the Basic plan, which serves about 12 months of v5 daily history, so the timing check on the page is labelled as limited.
 
 To load real data:
 

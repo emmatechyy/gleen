@@ -3,34 +3,42 @@
 import { useEffect, useMemo, useState } from "react";
 import { PREVIEW_START_PRICE, type DataMode, type SeriesRef } from "@/lib/refs";
 import type { Series } from "@/lib/types";
-import { WEEKDAYS, ordinal, scheduleKey, scheduleLabel, simulate, type Schedule, type SimResult } from "@/lib/schedule";
-import { equalBudgetAmount, splitHalfVerdict, type Verdict } from "@/lib/verdict";
+import { WEEKDAYS, ordinal, scheduleKey, simulate, type Schedule, type SimResult } from "@/lib/schedule";
+import { equalBudgetAmount, splitHalfVerdict, MIN_HALF_MONTHS, type Verdict } from "@/lib/verdict";
 import { syntheticSeries } from "@/lib/synthetic";
-import { longDate, money, price, signedPct, units } from "@/lib/format";
+import { CURRENCIES, REGIONS, currencyName, startAmount } from "@/lib/currencies";
+import { group, longDate, money, monthYear, price, symbol, units } from "@/lib/format";
 
 type Kind = Schedule["kind"];
-const DEFAULT_AMOUNT: Record<string, number> = { USD: 100, EUR: 100, GBP: 100, NGN: 150000, KES: 13000, ZAR: 1800 };
+const COIN_ORDER = ["BTC", "ETH", "SOL", "BNB", "XRP"];
 const PREVIEW_RATE: Record<string, number> = { USD: 1, NGN: 1450 };
 
+/** Everyday wording for a schedule, used on the receipt and in the table. */
+function howOften(s: Schedule): string {
+  if (s.kind === "monthly") return s.day >= 31 ? "Monthly, last day" : "Monthly, " + ordinal(s.day);
+  if (s.kind === "twice") return "Twice a month, 1st and 15th";
+  return "Weekly, " + WEEKDAYS[s.weekday] + "s";
+}
+
 export default function Gleen({ data }: { data: DataMode }) {
-  if (data.mode === "empty") return <Shell status={<>History not loaded</>}><EmptyState /></Shell>;
+  if (data.mode === "empty") return <Shell status="No price history loaded"><EmptyState /></Shell>;
   return <Workspace data={data} />;
 }
 
 function Shell({ status, children, banner }: { status: React.ReactNode; children: React.ReactNode; banner?: React.ReactNode }) {
   return (
     <>
+      <a className="skip" href="#receipt">Skip to the receipt</a>
       {banner}
-      <header className="masthead">
-        <div className="wrap masthead-row">
+      <header className="top">
+        <div className="wrap top-row">
           <p className="wordmark">Gleen</p>
-          <p className="tagline">A receipt for the recurring buy you are about to set, in the currency you are paid in.</p>
           <p className="status">{status}</p>
         </div>
       </header>
       <main className="wrap">{children}</main>
       <footer className="wrap colophon">
-        <p>Not financial advice. Past prices do not tell you future prices. Gleen only compares schedules you could set in advance; it never compares against the cheapest day in hindsight.</p>
+        <p>Gleen is not financial advice. Past prices do not predict future prices. It only compares schedules you could have set up in advance; it never compares against the cheapest day picked with hindsight.</p>
         <p>Built by Sniper for the CoinMarketCap API Hackathon, Round 2.</p>
       </footer>
     </>
@@ -39,19 +47,20 @@ function Shell({ status, children, banner }: { status: React.ReactNode; children
 
 function Workspace({ data }: { data: Exclude<DataMode, { mode: "empty" }> }) {
   const refs = data.refs;
-  const ORDER = ["BTC", "ETH", "SOL", "BNB", "XRP"];
-  const coins = uniq(refs.map((r) => r.coin)).sort((a, b) => (ORDER.indexOf(a) + 99) % 99 - (ORDER.indexOf(b) + 99) % 99 || a.localeCompare(b));
+  const coins = uniq(refs.map((r) => r.coin)).sort((a, b) => rank(a) - rank(b) || a.localeCompare(b));
   const [coin, setCoin] = useState(coins[0]);
-  const currencies = refs.filter((r) => r.coin === coin).map((r) => r.currency);
-  const [currency, setCurrency] = useState(currencies.includes("NGN") ? "NGN" : currencies[0]);
-  const cur = currencies.includes(currency) ? currency : currencies[0];
-  const ref = refs.find((r) => r.coin === coin && r.currency === cur)!;
+  const coinRefs = refs.filter((r) => r.coin === coin);
+  const codes = coinRefs.map((r) => r.currency);
+  const [currency, setCurrency] = useState(codes.includes("NGN") ? "NGN" : codes.includes("USD") ? "USD" : codes[0]);
+  const cur = codes.includes(currency) ? currency : codes[0];
+  const ref = coinRefs.find((r) => r.currency === cur)!;
 
-  const [amountText, setAmountText] = useState(String(DEFAULT_AMOUNT[cur] ?? 100));
+  const [amountText, setAmountText] = useState(group(startAmount(cur)));
   const [kind, setKind] = useState<Kind>("monthly");
   const [payday, setPayday] = useState(25);
   const [weekday, setWeekday] = useState(5);
-  const [start, setStart] = useState("2020-01-01");
+  const months = monthStarts(ref.first, ref.last);
+  const [start, setStart] = useState(months[0].value);
 
   const [series, setSeries] = useState<Series | null>(null);
   const [loadError, setLoadError] = useState<string | null>(null);
@@ -88,21 +97,28 @@ function Workspace({ data }: { data: Exclude<DataMode, { mode: "empty" }> }) {
 
   const preview = data.mode === "preview";
   const status = preview
-    ? <>Synthetic preview series, not CoinMarketCap data</>
-    : <>CoinMarketCap API snapshot{data.fetchedAt ? ", " + longDate(data.fetchedAt.slice(0, 10)) : ""}</>;
+    ? "Synthetic preview prices, not CoinMarketCap data"
+    : <>Prices from the CoinMarketCap API, {longDate(ref.first)} to {longDate(ref.last)}. <a href="#evidence">See the API calls</a></>;
+  const byRegion = REGIONS.map((region) => ({ region, items: coinRefs.filter((r) => (CURRENCIES[r.currency]?.region ?? "Other") === region) }))
+    .filter((g) => g.items.length > 0);
+  const unlisted = coinRefs.filter((r) => !CURRENCIES[r.currency]);
+  const coinName = coinRefs[0]?.coinName ?? coin;
 
   return (
     <Shell status={status} banner={preview ? (
       <div className="preview-banner" role="note">
-        <div className="wrap"><strong>Preview with a synthetic price series.</strong> This is not CoinMarketCap data and these are not real results. Run <code>npm run fetch</code> with an API key to load real history.</div>
+        <div className="wrap"><strong>Preview with a synthetic price series.</strong> This is not CoinMarketCap data and these are not real results.</div>
       </div>
     ) : undefined}>
-      <div className="layout">
-        <form className="setup" aria-label="Recurring buy" onSubmit={(e) => e.preventDefault()}>
-          <h1 className="setup-title">Recurring buy</h1>
+      <section className="intro">
+        <h1>See what a regular crypto buy would have given you, in the money you are paid in.</h1>
+        <p>Choose a coin, your currency, an amount and how often you would buy. Gleen prints a receipt from the past year of real prices, then checks whether another day of the month would have done any better.</p>
+      </section>
 
-          <fieldset className="field">
-            <legend>Buy</legend>
+      <div className="layout">
+        <form className="setup" aria-label="Your recurring buy" onSubmit={(e) => e.preventDefault()}>
+          <fieldset className="step">
+            <legend><span className="n">1</span>Coin</legend>
             <div className="seg" role="radiogroup" aria-label="Coin">
               {coins.map((c) => (
                 <label key={c} className="seg-item">
@@ -111,57 +127,69 @@ function Workspace({ data }: { data: Exclude<DataMode, { mode: "empty" }> }) {
                 </label>
               ))}
             </div>
+            <p className="hint">{coinName}</p>
           </fieldset>
 
-          <div className="field">
-            <label htmlFor="currency">Paid in</label>
+          <div className="step">
+            <label htmlFor="currency" className="step-label"><span className="n">2</span>Currency you are paid in</label>
             <select id="currency" value={cur} onChange={(e) => {
               const next = e.target.value;
-              if (amountText === String(DEFAULT_AMOUNT[cur] ?? 100)) setAmountText(String(DEFAULT_AMOUNT[next] ?? 100));
+              if (Number(amountText.replace(/[,\s]/g, "")) === startAmount(cur)) setAmountText(group(startAmount(next)));
               setCurrency(next);
             }}>
-              {currencies.map((c) => <option key={c} value={c}>{c}</option>)}
+              {byRegion.map((g) => (
+                <optgroup key={g.region} label={g.region}>
+                  {g.items.sort((a, b) => currencyName(a.currency).localeCompare(currencyName(b.currency))).map((r) => (
+                    <option key={r.currency} value={r.currency}>{currencyName(r.currency, r.currencyName)} ({r.currency})</option>
+                  ))}
+                </optgroup>
+              ))}
+              {unlisted.map((r) => <option key={r.currency} value={r.currency}>{r.currencyName ?? r.currency} ({r.currency})</option>)}
             </select>
+            <p className="hint">{codes.length} currencies. Every amount on the receipt is in this one.</p>
           </div>
 
-          <div className="field">
-            <label htmlFor="amount">Amount per buy</label>
-            <div className="amount">
-              <span aria-hidden="true">{ref.currencySign || cur}</span>
+          <div className="step">
+            <label htmlFor="amount" className="step-label"><span className="n">3</span>Amount each time</label>
+            <div className="amount" data-invalid={!amountOk || undefined}>
+              <span aria-hidden="true">{symbol(cur)}</span>
               <input id="amount" inputMode="decimal" autoComplete="off" value={amountText}
-                aria-invalid={!amountOk} onChange={(e) => setAmountText(e.target.value)} />
+                aria-invalid={!amountOk} aria-describedby="amount-hint"
+                onChange={(e) => setAmountText(e.target.value)}
+                onBlur={() => amountOk && setAmountText(group(amount))} />
+              <span className="cur-code" aria-hidden="true">{cur}</span>
             </div>
-            {!amountOk && <p className="hint error">Enter an amount above zero.</p>}
+            <p id="amount-hint" className={"hint" + (amountOk ? "" : " error")}>{amountOk ? "How much you would put in on each buy." : "Enter an amount above zero."}</p>
           </div>
 
-          <fieldset className="field">
-            <legend>Repeats</legend>
+          <fieldset className="step">
+            <legend><span className="n">4</span>How often</legend>
             <div className="repeat">
               <label className="repeat-row">
                 <input type="radio" name="kind" checked={kind === "monthly"} onChange={() => setKind("monthly")} />
-                <span>Monthly, on payday</span>
+                <span>Once a month, on payday</span>
               </label>
               {kind === "monthly" && (
                 <div className="repeat-sub">
-                  <label htmlFor="payday" className="sr-only">Payday</label>
+                  <label htmlFor="payday">Payday</label>
                   <select id="payday" value={payday} onChange={(e) => setPayday(Number(e.target.value))}>
-                    {Array.from({ length: 30 }, (_, i) => i + 1).map((d) => <option key={d} value={d}>{ordinal(d)}</option>)}
-                    <option value={31}>Last day of the month</option>
+                    {Array.from({ length: 30 }, (_, i) => i + 1).map((d) => <option key={d} value={d}>The {ordinal(d)} of the month</option>)}
+                    <option value={31}>The last day of the month</option>
                   </select>
-                  {payday >= 29 && payday < 31 && <p className="hint">In shorter months this buys on the last day.</p>}
+                  <p className="hint">The day your pay usually arrives. In shorter months, a late payday falls on the last day.</p>
                 </div>
               )}
               <label className="repeat-row">
                 <input type="radio" name="kind" checked={kind === "twice"} onChange={() => setKind("twice")} />
-                <span>Twice a month, 1st and 15th</span>
+                <span>Twice a month, on the 1st and 15th</span>
               </label>
               <label className="repeat-row">
                 <input type="radio" name="kind" checked={kind === "weekly"} onChange={() => setKind("weekly")} />
-                <span>Weekly</span>
+                <span>Every week</span>
               </label>
               {kind === "weekly" && (
                 <div className="repeat-sub">
-                  <label htmlFor="weekday" className="sr-only">Weekday</label>
+                  <label htmlFor="weekday">Day of the week</label>
                   <select id="weekday" value={weekday} onChange={(e) => setWeekday(Number(e.target.value))}>
                     {WEEKDAYS.map((w, i) => <option key={w} value={i}>{w}</option>)}
                   </select>
@@ -170,24 +198,39 @@ function Workspace({ data }: { data: Exclude<DataMode, { mode: "empty" }> }) {
             </div>
           </fieldset>
 
-          <div className="field">
-            <label htmlFor="start">Starting</label>
-            <input id="start" type="date" value={startClamped} min={ref.first} max={ref.last} onChange={(e) => e.target.value && setStart(e.target.value)} />
-            <p className="hint">History for {coin}/{cur} runs {longDate(ref.first)} to {longDate(ref.last)}, the most the Basic CoinMarketCap plan allows (about 12 months).</p>
+          <div className="step">
+            <label htmlFor="start" className="step-label"><span className="n">5</span>Starting from</label>
+            <select id="start" value={months.some((m) => m.value === startClamped) ? startClamped : months[0].value} onChange={(e) => setStart(e.target.value)}>
+              {months.map((m) => <option key={m.value} value={m.value}>{m.label}</option>)}
+            </select>
+            <p className="hint">Prices go back to {longDate(ref.first)}, about one year. That is the limit for this app&rsquo;s CoinMarketCap Basic plan key.</p>
           </div>
         </form>
 
-        <section className="output" aria-live="polite">
-          {loadError && <p className="notice">Could not load the saved history for {coin}/{cur} ({loadError}).</p>}
-          {!result && !loadError && <p className="notice">Loading {coin}/{cur} history.</p>}
+        <section className="output" aria-live="polite" id="receipt" tabIndex={-1}>
+          {loadError && <p className="notice">Could not load the saved prices for {coin} in {cur} ({loadError}).</p>}
+          {!result && !loadError && <p className="notice">Loading prices for {coin} in {cur}.</p>}
           {result && <Receipt r={result.mine} verdict={result.verdict} series={result.series} preview={preview} />}
-          {result && <Alternatives mine={result.mine} alts={result.alts} verdict={result.verdict} series={result.series} />}
-          {result && <LowHours mine={result.mine} series={result.series} />}
-          {result && <EvidenceBlock series={result.series} credits={data.mode === "cmc" ? data.credits : null} />}
+          {result && <Alternatives mine={result.mine} alts={result.alts} series={result.series} />}
+          {result && <Evidence series={result.series} mine={result.mine} credits={data.mode === "cmc" ? data.credits : null} count={refs.length} />}
         </section>
       </div>
     </Shell>
   );
+}
+
+function rank(c: string) { const i = COIN_ORDER.indexOf(c); return i < 0 ? 99 : i; }
+
+function monthStarts(first: string, last: string): { value: string; label: string }[] {
+  const out: { value: string; label: string }[] = [{ value: first, label: monthYear(first) + " (from " + longDate(first) + ")" }];
+  let y = Number(first.slice(0, 4)), m = Number(first.slice(5, 7));
+  while (true) {
+    m++; if (m === 13) { m = 1; y++; }
+    const v = y + "-" + String(m).padStart(2, "0") + "-01";
+    if (v > last) break;
+    out.push({ value: v, label: monthYear(v) });
+  }
+  return out;
 }
 
 function alternativesFor(s: Schedule): Schedule[] {
@@ -197,61 +240,71 @@ function alternativesFor(s: Schedule): Schedule[] {
     ...WEEKDAYS.map((_, i) => ({ kind: "weekly" as const, weekday: i === 6 ? 0 : i + 1 })),
   ];
   const k = scheduleKey(s);
-  const out = list.filter((x) => scheduleKey(x) !== k);
-  return [s, ...out];
+  return [s, ...list.filter((x) => scheduleKey(x) !== k)];
 }
 
 function Receipt({ r, verdict, series, preview }: { r: SimResult; verdict: Verdict; series: Series; preview: boolean }) {
   const cur = series.currency;
+  const curName = currencyName(cur, series.currencyName);
+  if (r.purchases.length === 0) {
+    return <article className="receipt"><p className="notice">This schedule makes no buys between the start date and {longDate(r.valuedAt)}. Pick an earlier start.</p></article>;
+  }
   const first = r.purchases[0];
   const last = r.purchases[r.purchases.length - 1];
-  const gain = r.spent > 0 ? (r.value / r.spent - 1) * 100 : 0;
+  const diff = r.value - r.spent;
+  const pct = r.spent > 0 ? (diff / r.spent) * 100 : 0;
   const no = series.coin + "-" + cur + "-" + scheduleKey(r.schedule).toUpperCase();
-  if (r.purchases.length === 0) {
-    return <article className="receipt"><p className="notice">This schedule makes no buys between the start date and {longDate(r.valuedAt)}.</p></article>;
-  }
+  const fell = series.days.find((d) => d.d === first.filled)!.o > r.lastClose;
   return (
     <article className="receipt" aria-label="Receipt">
       {preview && <p className="stamp" aria-hidden="true">Synthetic</p>}
       <header className="r-head">
         <div>
           <p className="r-brand">Gleen</p>
-          <p className="r-sub">Recurring buy, {series.coinName} in {cur}</p>
+          <p className="r-sub">{series.coinName}, bought with {curName} ({cur})</p>
         </div>
         <p className="r-no">No. {no}</p>
       </header>
 
       <dl className="r-lines">
-        <Line k="Schedule" v={scheduleLabel(r.schedule)} />
-        <Line k="Per buy" v={money(r.amount, cur)} />
+        <Line k="How often" v={howOften(r.schedule)} />
+        <Line k="Each buy" v={money(r.amount, cur)} />
         <Line k="First buy" v={longDate(first.scheduled)} />
         <Line k="Last buy" v={longDate(last.scheduled)} />
       </dl>
       <hr className="r-rule" />
       <dl className="r-lines">
-        <Line k="Buys made" v={String(r.purchases.length)} />
-        <Line k="Total spent" v={money(r.spent, cur)} />
-        <Line k={series.coinName + " held"} v={units(r.units, series.coin)} />
-        <Line k="Average cost" v={price(r.avgCost, cur) + " / " + series.coin} />
+        <Line k="Number of buys" v={String(r.purchases.length)} />
+        <Line k="Total you put in" v={money(r.spent, cur)} />
+        <Line k={series.coinName + " you would hold"} v={units(r.units, series.coin)} />
+        <Line k="Average price you paid" v={price(r.avgCost, cur) + " per " + series.coin} />
       </dl>
       <hr className="r-rule" />
       <dl className="r-lines r-total">
-        <Line k={"Worth at close, " + longDate(r.valuedAt)} v={money(r.value, cur)} />
-        <Line k="Against spend" v={signedPct(gain)} />
+        <Line k={"Worth on " + longDate(r.valuedAt)} v={money(r.value, cur)} />
       </dl>
+      <p className={"r-result " + (diff < 0 ? "is-down" : "is-up")}>
+        {diff === 0 ? "Exactly what you put in." : <>{money(Math.abs(diff), cur)} {diff < 0 ? "less" : "more"} than you put in <span className="pct">({diff < 0 ? "down" : "up"} {Math.abs(pct).toFixed(1)}%)</span></>}
+      </p>
+      {diff < 0 && fell && (
+        <p className="r-note">{series.coinName}&rsquo;s price in {cur} fell between your first buy and {longDate(r.valuedAt)}. The loss is the market&rsquo;s move, not an error in the sum.</p>
+      )}
       <hr className="r-rule r-double" />
-      <section className="verdict" aria-label="Verdict">
-        <p className="verdict-label">{verdict.kind === "switch" ? "Verdict: a schedule did better, and it held" : verdict.kind === "limited" ? "Verdict: keep your payday (limited check)" : "Verdict: keep your payday"}</p>
-        <p className="verdict-text">{verdict.text}</p>
-        {verdict.kind === "limited" && (
-          <p className="verdict-method">Limited check: the history here is about one year, split into the earlier {verdict.early.months} and later {verdict.late.months} months. The full rule needs 12 months in each half, so this is reported for information and never counts as an edge.</p>
-        )}
-        {(verdict.kind === "keep" || verdict.kind === "switch") && (
-          <p className="verdict-method">Split-half check: the best alternative was picked on the earlier {verdict.early.months} months and tested on the later {verdict.late.months}. A gap counts only if it is still there later with t of 2 or more.</p>
-        )}
+      <section className="verdict" aria-label="Does the day matter?">
+        <p className="verdict-label">Does the day you buy matter?</p>
+        <p className="verdict-text">{verdict.plain}</p>
+        <details className="how">
+          <summary>How this was checked</summary>
+          <div className="how-body">
+            <p>Gleen tried {verdict.kind === "short" ? "the" : "36"} other schedules you could have set up in advance: every day of the month from the 1st to the 28th, the last day, the 1st and 15th, and each day of the week. Each gets the same yearly budget as yours. It never compares against the cheapest day picked with hindsight.</p>
+            <p>To avoid being fooled by luck, it picks the best alternative using only the earlier part of the history, then checks whether that schedule still did better in the later part. A difference only counts if it holds up there with a t-statistic of 2 or more.</p>
+            {verdict.kind === "limited" && <p>This history is about one year, so each part is only about {verdict.early.months} months. The full check needs {MIN_HALF_MONTHS} months in each part. The result below is shown for the record and is never treated as a reliable edge.</p>}
+            <p className="how-tech">{verdict.text}</p>
+          </div>
+        </details>
       </section>
       <hr className="r-rule" />
-      <p className="r-foot">Each buy fills at the UTC daily open of its date, from the {series.source === "cmc" ? "CoinMarketCap" : "synthetic"} 1d candle. Missing days roll to the next candle. Not financial advice.</p>
+      <p className="r-foot">Each buy uses that day&rsquo;s opening price (00:00 UTC) from {series.source === "cmc" ? "CoinMarketCap" : "a synthetic series"}. The holding is valued at the latest daily close. Not financial advice.</p>
     </article>
   );
 }
@@ -260,50 +313,80 @@ function Line({ k, v }: { k: string; v: string }) {
   return <div className="line"><dt>{k}</dt><dd>{v}</dd></div>;
 }
 
-function Alternatives({ mine, alts, verdict, series }: { mine: SimResult; alts: SimResult[]; verdict: Verdict; series: Series }) {
+function vsYours(diff: number): string {
+  if (Math.abs(diff) < 0.05) return "About the same";
+  return Math.abs(diff).toFixed(1) + "% " + (diff < 0 ? "lower" : "higher");
+}
+
+function Alternatives({ mine, alts, series }: { mine: SimResult; alts: SimResult[]; series: Series }) {
   const cur = series.currency;
-  const bestKey = verdict.kind === "short" || verdict.kind === "limited" ? null : scheduleKey(verdict.best);
   return (
     <section className="block" aria-labelledby="alts-h">
-      <h2 id="alts-h">Schedules you could have set instead</h2>
-      <p className="block-note">Same yearly budget as yours, same start date. Only schedules you can set in advance.</p>
-      <div className="table-scroll" tabIndex={0} role="region" aria-labelledby="alts-h">
-        <table className="ledger">
-          <thead>
-            <tr>
-              <th scope="col">Schedule</th>
-              <th scope="col" className="num">Per buy</th>
-              <th scope="col" className="num">Buys</th>
-              <th scope="col" className="num">Spent</th>
-              <th scope="col" className="num">{series.coin} held</th>
-              <th scope="col" className="num">Worth now</th>
-              <th scope="col" className="num">Avg cost vs yours</th>
-            </tr>
-          </thead>
-          <tbody>
-            {alts.map((a, i) => {
-              const k = scheduleKey(a.schedule);
-              const diff = mine.avgCost > 0 ? (a.avgCost / mine.avgCost - 1) * 100 : 0;
-              return (
-                <tr key={k} className={i === 0 ? "is-mine" : undefined}>
-                  <th scope="row">
-                    {scheduleLabel(a.schedule)}
-                    {i === 0 && <span className="tag">Yours</span>}
-                    {k === bestKey && i !== 0 && <span className="tag tag-quiet">Best early</span>}
-                  </th>
-                  <td className="num">{money(a.amount, cur)}</td>
-                  <td className="num">{a.purchases.length}</td>
-                  <td className="num">{money(a.spent, cur)}</td>
-                  <td className="num">{units(a.units, "")}</td>
-                  <td className="num">{money(a.value, cur)}</td>
-                  <td className="num">{i === 0 ? "\u2014" : signedPct(diff)}</td>
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
-      </div>
-      <p className="block-note">Negative means that schedule paid less per coin than yours over the whole period. A small gap over the whole period is not an edge; the verdict above is the test.</p>
+      <h2 id="alts-h">Other schedules you could have chosen</h2>
+      <p className="block-note">Each spends the same amount per year as yours, from the same start. A lower price per coin means more coin for the same money.</p>
+      <table className="ledger">
+        <thead>
+          <tr>
+            <th scope="col">How often</th>
+            <th scope="col" className="num">Each buy</th>
+            <th scope="col" className="num">Buys</th>
+            <th scope="col" className="num">Put in</th>
+            <th scope="col" className="num">{series.coin} held</th>
+            <th scope="col" className="num">Worth now</th>
+            <th scope="col" className="num">Price per coin vs yours</th>
+          </tr>
+        </thead>
+        <tbody>
+          {alts.map((a, i) => {
+            const k = scheduleKey(a.schedule);
+            const diff = mine.avgCost > 0 ? (a.avgCost / mine.avgCost - 1) * 100 : 0;
+            return (
+              <tr key={k} className={i === 0 ? "is-mine" : undefined}>
+                <th scope="row">{howOften(a.schedule)}{i === 0 && <span className="tag">Yours</span>}</th>
+                <td className="num" data-label="Each buy">{money(a.amount, cur)}</td>
+                <td className="num" data-label="Buys">{a.purchases.length}</td>
+                <td className="num" data-label="Put in">{money(a.spent, cur)}</td>
+                <td className="num" data-label={series.coin + " held"}>{units(a.units, "")}</td>
+                <td className="num" data-label="Worth now">{money(a.value, cur)}</td>
+                <td className={"num vs" + (i === 0 ? "" : diff < -0.05 ? " is-lower" : diff > 0.05 ? " is-higher" : "")} data-label="Price per coin vs yours">{i === 0 ? "\u2014" : vsYours(diff)}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+      <p className="block-note">Small differences over one year are normal and are not a reason to change your payday. The answer on the receipt is the one that checks for luck.</p>
+    </section>
+  );
+}
+
+function Evidence({ series, mine, credits, count }: { series: Series; mine: SimResult; credits: number | null; count: number }) {
+  const e = series.evidence;
+  const qs = new URLSearchParams(e.params).toString();
+  return (
+    <section className="block evidence" id="evidence" aria-labelledby="ev-h">
+      <h2 id="ev-h">Behind the numbers</h2>
+      <p className="block-note">The exact CoinMarketCap API request this receipt was built from. You can skip this; it is here for judges and anyone who wants to check.</p>
+      <details className="ev-details">
+        <summary>Show the API request and response</summary>
+        {series.source !== "cmc" ? (
+          <p className="block-note">No request: this preview uses generated prices.</p>
+        ) : (
+          <div className="ev-body">
+            <dl className="ev-grid">
+              <div className="wide"><dt>Endpoint</dt><dd><code>GET {e.endpoint}</code></dd></div>
+              <div><dt>Status</dt><dd>HTTP {e.httpStatus}</dd></div>
+              <div><dt>Credits for this call</dt><dd>{e.creditCount ?? "not reported"}</dd></div>
+              <div><dt>Daily candles</dt><dd>{e.rows}</dd></div>
+              <div><dt>Fetched</dt><dd>{longDate(e.fetchedAt.slice(0, 10))}, {e.fetchedAt.slice(11, 16)} UTC</dd></div>
+            </dl>
+            <pre className="code">{"GET https://pro-api.coinmarketcap.com" + e.endpoint + "?" + qs + "\nX-CMC_PRO_API_KEY: [removed]"}</pre>
+            <p className="block-note">First and last rows of the saved response, as returned. Each row is: open, high, low, close, volume, market cap, open time, time of the high, time of the low, close time.</p>
+            <pre className="code">{"\"data\": [\n" + e.firstRows.map((r) => "  " + JSON.stringify(r)).join(",\n") + ",\n  \u2026\n  " + e.lastRows.map((r) => JSON.stringify(r)).join(",\n") + "\n]"}</pre>
+            <p className="block-note">The snapshot holds {count} price series (5 coins in each currency), from GET /v1/fiat/map, GET /v1/cryptocurrency/map and GET /v5/cryptocurrency/ohlcv/historical{credits != null ? ", " + credits + " API credits in total" : ""}. It is saved with the app so the demo keeps working without a live key.</p>
+            <LowHours mine={mine} series={series} />
+          </div>
+        )}
+      </details>
     </section>
   );
 }
@@ -320,48 +403,19 @@ function LowHours({ mine, series }: { mine: SimResult; series: Series }) {
   if (n === 0) return null;
   const max = Math.max(...counts);
   return (
-    <section className="block" aria-labelledby="low-h">
-      <h2 id="low-h">When the daily low printed</h2>
-      <p className="block-note">UTC hour of each day&rsquo;s low (lowTime) since your first buy, {n} days. For reading only: nobody can schedule a buy at the low, so this never enters the receipt.</p>
+    <div className="low">
+      <h3>When each day&rsquo;s low price happened</h3>
+      <p className="block-note">Hour of the day (UTC) of each day&rsquo;s lowest price, from the lowTime field, over {n} days. Shown for interest only: nobody can schedule a buy at the low, so it never enters the receipt.</p>
       <ol className="hours" aria-label="Days per UTC hour">
         {counts.map((c, h) => (
           <li key={h} title={String(h).padStart(2, "0") + ":00 UTC, " + c + " days"}>
             <span className="bar" style={{ height: (max ? (c / max) * 100 : 0) + "%" }} />
-            <span className="h">{h % 6 === 0 ? String(h).padStart(2, "0") : ""}</span>
+            <span className="h" aria-hidden="true">{h % 6 === 0 ? String(h).padStart(2, "0") + ":00" : ""}</span>
             <span className="sr-only">{String(h).padStart(2, "0")}:00 UTC: {c} days</span>
           </li>
         ))}
       </ol>
-    </section>
-  );
-}
-
-function EvidenceBlock({ series, credits }: { series: Series; credits: number | null }) {
-  const e = series.evidence;
-  if (series.source !== "cmc") {
-    return (
-      <section className="block evidence" aria-labelledby="ev-h">
-        <h2 id="ev-h">Where the numbers come from</h2>
-        <p className="block-note">Nowhere real yet. This preview uses a generated price series so the layout can be checked. No CoinMarketCap request was made.</p>
-        <pre className="code">{"GET https://pro-api.coinmarketcap.com/v5/cryptocurrency/ohlcv/historical\n  ?id=<coin id>&interval=1d&time_start=2017-01-01&count=10000&convert_id=<fiat id>\nX-CMC_PRO_API_KEY: [kept out of the repo]"}</pre>
-      </section>
-    );
-  }
-  const qs = new URLSearchParams(e.params).toString();
-  return (
-    <section className="block evidence" aria-labelledby="ev-h">
-      <h2 id="ev-h">Where the numbers come from</h2>
-      <dl className="ev-grid">
-        <div><dt>Request</dt><dd><code>GET {e.endpoint}</code></dd></div>
-        <div><dt>Status</dt><dd>HTTP {e.httpStatus}</dd></div>
-        <div><dt>Credits</dt><dd>{e.creditCount ?? "not reported"}{credits != null ? " (snapshot total " + credits + ")" : ""}</dd></div>
-        <div><dt>Candles</dt><dd>{e.rows}</dd></div>
-        <div><dt>Fetched</dt><dd>{e.fetchedAt.replace("T", " ").slice(0, 16)} UTC</dd></div>
-      </dl>
-      <pre className="code">{"GET https://pro-api.coinmarketcap.com" + e.endpoint + "?" + qs + "\nX-CMC_PRO_API_KEY: [removed]"}</pre>
-      <p className="block-note">First and last rows of the saved response, verbatim. Values by position: open, high, low, close, volume, market cap, openTime, highTime, lowTime, closeTime.</p>
-      <pre className="code">{"\"data\": [\n" + e.firstRows.map((r) => "  " + JSON.stringify(r)).join(",\n") + ",\n  \u2026\n  " + e.lastRows.map((r) => JSON.stringify(r)).join(",\n") + "\n]"}</pre>
-    </section>
+    </div>
   );
 }
 
@@ -369,9 +423,7 @@ function EmptyState() {
   return (
     <div className="layout">
       <div className="setup setup-empty">
-        <h1 className="setup-title">Recurring buy</h1>
-        <p>Pick a coin, the currency you are paid in, an amount and a schedule: monthly on payday, the 1st and 15th, or weekly. Gleen prints what that schedule would have bought, and checks it against every other schedule you could have set.</p>
-        <p>The controls appear once real price history is loaded.</p>
+        <p>Gleen shows what a regular crypto buy would have given you, in the currency you are paid in. It needs saved price history first.</p>
       </div>
       <section className="output">
         <article className="receipt receipt-empty" aria-label="Receipt not printed">
@@ -386,13 +438,6 @@ function EmptyState() {
             <li><span>Fetch and save the daily history</span><code>npm run fetch</code></li>
             <li><span>Rebuild; the page ships the saved snapshot</span><code>npm run build</code></li>
           </ol>
-          <hr className="r-rule" />
-          <dl className="r-lines">
-            <Line k="GET /v1/fiat/map" v="currency ids" />
-            <Line k="GET /v1/cryptocurrency/map" v="coin ids" />
-            <Line k="GET /v5/cryptocurrency/ohlcv/historical" v="1d candles" />
-          </dl>
-          <p className="r-foot">The key is sent as a header and never written to disk. Not financial advice.</p>
         </article>
       </section>
     </div>

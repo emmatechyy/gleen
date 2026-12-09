@@ -1,5 +1,5 @@
 export interface SeriesRef {
-  file: string; coin: string; coinName: string; currency: string; currencySign: string;
+  file: string; coin: string; coinName: string; currency: string; currencySign: string; currencyName?: string;
   first: string; last: string; rows: number;
 }
 

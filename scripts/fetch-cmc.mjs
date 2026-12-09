@@ -8,7 +8,7 @@
 // It is never printed and never written to disk. Saved evidence contains the URL path and
 // query parameters only, and every saved file is checked for the key before it is written.
 
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, writeFile, readFile } from "node:fs/promises";
 import { join } from "node:path";
 
 const KEY = process.env.CMC_PRO_API_KEY || process.env.CMC_API_KEY || process.env.COINMARKETCAP_API_KEY || "";
@@ -39,9 +39,13 @@ async function save(rel, obj) {
   await writeFile(p, safe(JSON.stringify(obj, null, 1)) + "\n");
 }
 
+const SKIP_EXISTING = process.argv.includes("--skip-existing");
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let credits = 0;
 const log = [];
-async function call(path, params) {
+async function call(path, params, attempt = 0) {
+  // Basic plan: 50 requests a minute. Space calls out and wait out a 429 once.
+  await sleep(1400);
   const qs = new URLSearchParams(params).toString();
   const t0 = Date.now();
   const res = await fetch(BASE + path + "?" + qs, { headers: { "X-CMC_PRO_API_KEY": KEY, Accept: "application/json" } });
@@ -53,6 +57,11 @@ async function call(path, params) {
     creditCount: status.credit_count ?? null, elapsedMs: status.elapsed ?? Date.now() - t0,
     errorCode: status.error_code ?? null, errorMessage: status.error_message ?? null,
   };
+  if (res.status === 429 && attempt < 2) {
+    console.log("429 rate limit, waiting 65 s");
+    await sleep(65000);
+    return call(path, params, attempt + 1);
+  }
   log.push(entry);
   console.log(res.status, path, qs, "credits=" + (status.credit_count ?? "?"), status.error_message ? "error=" + status.error_message : "");
   return { res, body, entry };
@@ -77,6 +86,10 @@ for (const sym of COINS) {
   for (const cur of CURRENCIES) {
     const f = fiatBySym.get(cur);
     if (!f) { manifest.missing.push({ coin: sym, currency: cur, reason: "not in /v1/fiat/map" }); continue; }
+    if (SKIP_EXISTING) {
+      const have = await readFile(join(root, "data/snapshots/" + sym + "-" + cur + ".json"), "utf8").catch(() => null);
+      if (have) continue;
+    }
     const params = { id: String(coin.id), interval: "1d", time_start: START, count: "400", convert_id: String(f.id) };
     const r = await call("/v5/cryptocurrency/ohlcv/historical", params);
     const rows = Array.isArray(r.body.data) ? r.body.data : [];
@@ -89,7 +102,7 @@ for (const sym of COINS) {
       .filter((x) => Array.isArray(x) && x[0] != null && x[3] != null && x[6])
       .map((x) => ({ d: String(x[6]).slice(0, 10), o: x[0], c: x[3], ht: x[7] ?? null, lt: x[8] ?? null }));
     const series = {
-      coin: sym, coinName: coin.name, coinId: coin.id, currency: cur, currencyId: f.id, currencySign: f.sign ?? "",
+      coin: sym, coinName: coin.name, coinId: coin.id, currency: cur, currencyId: f.id, currencySign: f.sign ?? "", currencyName: f.name ?? cur,
       source: "cmc", days,
       evidence: { ...r.entry, rows: rows.length, firstRows: rows.slice(0, 2), lastRows: rows.slice(-1) },
     };
@@ -97,7 +110,18 @@ for (const sym of COINS) {
     manifest.series.push({ coin: sym, currency: cur, rows: rows.length, first: days[0]?.d, last: days.at(-1)?.d, credits: r.entry.creditCount });
   }
 }
-manifest.totalCredits = credits;
-manifest.calls = log;
-await save("data/manifest.json", manifest);
+// Merge with earlier runs so a partial fetch (e.g. new currencies only) keeps the earlier series.
+const prev = JSON.parse(await readFile(join(root, "data/manifest.json"), "utf8").catch(() => "null"));
+const key = (x) => x.coin + "-" + (x.currency ?? "");
+const fetched = new Set([...manifest.series, ...manifest.missing].map(key));
+const runs = prev ? (prev.runs ?? [{ fetchedAt: prev.fetchedAt, start: prev.start, credits: prev.totalCredits, calls: prev.calls }]) : [];
+runs.push({ fetchedAt: manifest.fetchedAt, start: START, credits, calls: log });
+const merged = {
+  fetchedAt: manifest.fetchedAt, start: START,
+  series: [...(prev?.series ?? []).filter((x) => !fetched.has(key(x))), ...manifest.series],
+  missing: [...(prev?.missing ?? []).filter((x) => !fetched.has(key(x))), ...manifest.missing],
+  totalCredits: runs.reduce((a, r) => a + (r.credits ?? 0), 0),
+  runs,
+};
+await save("data/manifest.json", merged);
 console.log("saved", manifest.series.length, "series;", manifest.missing.length, "missing; credits used", credits);

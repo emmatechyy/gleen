@@ -6,7 +6,7 @@
    "include_metals": "false"
   },
   "httpStatus": 200,
-  "fetchedAt": "2026-12-09T08:41:39.282Z",
+  "fetchedAt": "2026-12-09T08:47:54.387Z",
   "creditCount": 1,
   "elapsedMs": 3,
   "errorCode": 0,
@@ -574,7 +574,7 @@
    }
   ],
   "status": {
-   "timestamp": "2026-12-09T08:41:39.005Z",
+   "timestamp": "2026-12-09T08:47:54.206Z",
    "error_code": 0,
    "error_message": null,
    "elapsed": 3,

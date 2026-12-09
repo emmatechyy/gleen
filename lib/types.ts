@@ -33,6 +33,7 @@ export interface Series {
   currency: string;
   currencyId: number;
   currencySign: string;
+  currencyName?: string;
   days: Day[];
   evidence: Evidence;
   /** "cmc" = loaded from a saved CoinMarketCap response. "synthetic" = local preview only. */

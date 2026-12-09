@@ -1,19 +1,22 @@
 import type { Metadata, Viewport } from "next";
-import { IBM_Plex_Mono, IBM_Plex_Sans } from "next/font/google";
+// Self-hosted fonts (Latin subset), so the build never depends on a font CDN.
+import "@fontsource/ibm-plex-sans/latin-400.css";
+import "@fontsource/ibm-plex-sans/latin-500.css";
+import "@fontsource/ibm-plex-sans/latin-600.css";
+import "@fontsource/ibm-plex-mono/latin-400.css";
+import "@fontsource/ibm-plex-mono/latin-500.css";
+import "@fontsource/ibm-plex-mono/latin-600.css";
 import "./globals.css";
 
-const sans = IBM_Plex_Sans({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-sans", display: "swap" });
-const mono = IBM_Plex_Mono({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-mono", display: "swap" });
-
 export const metadata: Metadata = {
-  title: "Gleen: a receipt for your recurring crypto buy",
-  description: "Price the recurring buy you are about to set, in the currency you are paid in, against every schedule you could have set instead.",
+  title: "Gleen: what a regular crypto buy would have given you",
+  description: "Pick a coin, the currency you are paid in, an amount and how often you would buy. Gleen prints a receipt from the past year of CoinMarketCap prices.",
 };
 export const viewport: Viewport = { themeColor: "#ecebe6", width: "device-width", initialScale: 1 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={sans.variable + " " + mono.variable}>
+    <html lang="en">
       <body>{children}</body>
     </html>
   );

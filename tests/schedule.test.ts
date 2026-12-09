@@ -93,6 +93,9 @@ describe("currency amounts", () => {
   it("formats naira and dollars", () => {
     expect(money(150000, "NGN")).toBe("\u20a6150,000");
     expect(money(12.5, "USD")).toBe("$12.50");
+    expect(money(150, "AUD")).toBe("A$150.00");
+    expect(money(2000, "MXN")).toBe("MX$2,000");
+    expect(money(1600000, "IDR")).toMatch(/^Rp\s?1,600,000$/);
   });
 });
 
@@ -102,6 +105,13 @@ describe("split-half verdict", () => {
     const v = splitHalfVerdict(days, { kind: "monthly", day: 25 }, "2018-01-01");
     expect(v.kind).toBe("keep");
     expect(v.text.startsWith("Keep the 25th")).toBe(true);
+  });
+  it("keeps every beginner sentence free of statistics", () => {
+    for (const seed of [1, 2, 3]) {
+      const days = synthDays({ start: "2018-01-01", end: "2025-12-31", startPrice: 100, seed, flat: true, vol: 0.03, weekdayBias: seed === 2 ? { 1: 0.95 } : undefined });
+      const v = splitHalfVerdict(days, { kind: "monthly", day: 25 }, "2018-01-01");
+      expect(v.plain).not.toMatch(/t =|split|t-stat/);
+    }
   });
   it("reports a weekday that was cheaper in both halves", () => {
     const days = synthDays({ start: "2018-01-01", end: "2025-12-31", startPrice: 100, seed: 42, flat: true, vol: 0.03, weekdayBias: { 1: 0.95 } });
@@ -118,6 +128,8 @@ describe("split-half verdict", () => {
     expect(v.kind).toBe("limited");
     expect(v.text.startsWith("Keep the 25th.")).toBe(true);
     expect(v.text).toContain("cannot show a reliable timing edge");
+    expect(v.plain.startsWith("Keep the 25th.")).toBe(true);
+    expect(v.plain).not.toMatch(/t =|split|half/);
   });
   it("does not run the test on short history", () => {
     const days = flatDays("2024-01-01", "2024-07-15");

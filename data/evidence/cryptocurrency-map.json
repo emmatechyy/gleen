@@ -7,9 +7,9 @@
    "listing_status": "active"
   },
   "httpStatus": 200,
-  "fetchedAt": "2026-12-09T08:41:39.501Z",
+  "fetchedAt": "2026-12-09T08:47:55.990Z",
   "creditCount": 0,
-  "elapsedMs": 2,
+  "elapsedMs": 1,
   "errorCode": 0,
   "errorMessage": null
  },
@@ -23,7 +23,7 @@
     "rank": 1,
     "is_active": 1,
     "first_historical_data": "2010-07-13T00:05:00.000Z",
-    "last_historical_data": "2026-12-09T08:35:00.000Z",
+    "last_historical_data": "2026-12-09T08:45:00.000Z",
     "platform": null
    },
    {
@@ -31,10 +31,10 @@
     "name": "Bitcoin Base",
     "symbol": "BTC",
     "slug": "bitcoin-base",
-    "rank": 3501,
+    "rank": 3502,
     "is_active": 1,
     "first_historical_data": "2025-09-29T23:30:00.000Z",
-    "last_historical_data": "2026-12-09T08:35:00.000Z",
+    "last_historical_data": "2026-12-09T08:45:00.000Z",
     "platform": {
      "id": 199,
      "name": "Base",
@@ -48,10 +48,10 @@
     "name": "Bitcoin AI",
     "symbol": "BTC",
     "slug": "bitcoin-ai",
-    "rank": 3557,
+    "rank": 3558,
     "is_active": 1,
     "first_historical_data": "2025-08-18T11:25:00.000Z",
-    "last_historical_data": "2026-12-09T08:35:00.000Z",
+    "last_historical_data": "2026-12-09T08:45:00.000Z",
     "platform": {
      "id": 14,
      "name": "BNB Smart Chain (BEP20)",
@@ -65,10 +65,10 @@
     "name": "Bitcoin Second Chance",
     "symbol": "BTC",
     "slug": "bitcoin-second-chance",
-    "rank": 3604,
+    "rank": 3605,
     "is_active": 1,
     "first_historical_data": "2025-10-13T11:10:00.000Z",
-    "last_historical_data": "2026-12-09T08:35:00.000Z",
+    "last_historical_data": "2026-12-09T08:45:00.000Z",
     "platform": {
      "id": 14,
      "name": "BNB Smart Chain (BEP20)",
@@ -85,7 +85,7 @@
     "rank": 3864,
     "is_active": 1,
     "first_historical_data": "2026-10-28T09:35:00.000Z",
-    "last_historical_data": "2026-12-09T08:35:00.000Z",
+    "last_historical_data": "2026-12-09T08:45:00.000Z",
     "platform": {
      "id": 300,
      "name": "Robinhood Chain",
@@ -99,10 +99,10 @@
     "name": "Bitcoin Gold AI",
     "symbol": "BTC",
     "slug": "bitcoin-gold-ai",
-    "rank": 5025,
+    "rank": 5019,
     "is_active": 1,
     "first_historical_data": "2026-02-16T07:10:00.000Z",
-    "last_historical_data": "2026-12-09T08:35:00.000Z",
+    "last_historical_data": "2026-12-09T08:45:00.000Z",
     "platform": {
      "id": 14,
      "name": "BNB Smart Chain (BEP20)",
@@ -116,10 +116,10 @@
     "name": "Bitcoin X (tokenxoff.xyz)",
     "symbol": "BTC",
     "slug": "bitcoin-x-tokenxoff-xyz",
-    "rank": 6977,
+    "rank": 6972,
     "is_active": 1,
     "first_historical_data": "2025-10-07T08:00:00.000Z",
-    "last_historical_data": "2026-12-09T08:35:00.000Z",
+    "last_historical_data": "2026-12-09T08:45:00.000Z",
     "platform": {
      "id": 14,
      "name": "BNB Smart Chain (BEP20)",
@@ -133,10 +133,10 @@
     "name": "Bitcoin Inu (tokeninu.xyz)",
     "symbol": "BTC",
     "slug": "bitcoin-inu-tokeninu-xyz",
-    "rank": 6986,
+    "rank": 6981,
     "is_active": 1,
     "first_historical_data": "2025-10-10T07:50:00.000Z",
-    "last_historical_data": "2026-12-09T08:35:00.000Z",
+    "last_historical_data": "2026-12-09T08:45:00.000Z",
     "platform": {
      "id": 14,
      "name": "BNB Smart Chain (BEP20)",
@@ -153,7 +153,7 @@
     "rank": 7747,
     "is_active": 1,
     "first_historical_data": "2026-01-29T07:50:00.000Z",
-    "last_historical_data": "2026-12-09T08:35:00.000Z",
+    "last_historical_data": "2026-12-09T08:45:00.000Z",
     "platform": {
      "id": 60,
      "name": "Near",
@@ -245,7 +245,7 @@
     "rank": 2,
     "is_active": 1,
     "first_historical_data": "2015-08-07T14:45:00.000Z",
-    "last_historical_data": "2026-12-09T08:35:00.000Z",
+    "last_historical_data": "2026-12-09T08:45:00.000Z",
     "platform": null
    },
    {
@@ -256,7 +256,7 @@
     "rank": 7746,
     "is_active": 1,
     "first_historical_data": "2026-01-29T07:45:00.000Z",
-    "last_historical_data": "2026-12-09T08:35:00.000Z",
+    "last_historical_data": "2026-12-09T08:45:00.000Z",
     "platform": {
      "id": 60,
      "name": "Near",
@@ -333,7 +333,7 @@
     "rank": 7,
     "is_active": 1,
     "first_historical_data": "2020-04-10T04:55:00.000Z",
-    "last_historical_data": "2026-12-09T08:35:00.000Z",
+    "last_historical_data": "2026-12-09T08:45:00.000Z",
     "platform": null
    },
    {
@@ -344,7 +344,7 @@
     "rank": 7622,
     "is_active": 1,
     "first_historical_data": "2022-01-17T19:40:00.000Z",
-    "last_historical_data": "2026-12-09T08:35:00.000Z",
+    "last_historical_data": "2026-12-09T08:45:00.000Z",
     "platform": {
      "id": 16,
      "name": "Solana",
@@ -445,7 +445,7 @@
     "rank": 5,
     "is_active": 1,
     "first_historical_data": "2017-07-25T04:30:00.000Z",
-    "last_historical_data": "2026-12-09T08:35:00.000Z",
+    "last_historical_data": "2026-12-09T08:45:00.000Z",
     "platform": null
    },
    {
@@ -453,10 +453,10 @@
     "name": "BNB AI",
     "symbol": "BNB",
     "slug": "bnb-ai",
-    "rank": 6927,
+    "rank": 6921,
     "is_active": 1,
     "first_historical_data": "2025-08-21T07:30:00.000Z",
-    "last_historical_data": "2026-12-09T08:35:00.000Z",
+    "last_historical_data": "2026-12-09T08:45:00.000Z",
     "platform": {
      "id": 14,
      "name": "BNB Smart Chain (BEP20)",
@@ -470,10 +470,10 @@
     "name": "BNBTiger Inu",
     "symbol": "BNB",
     "slug": "bnb-tiger-inu",
-    "rank": 6932,
+    "rank": 6926,
     "is_active": 1,
     "first_historical_data": "2025-08-27T07:20:00.000Z",
-    "last_historical_data": "2026-12-09T08:35:00.000Z",
+    "last_historical_data": "2026-12-09T08:45:00.000Z",
     "platform": {
      "id": 14,
      "name": "BNB Smart Chain (BEP20)",
@@ -505,7 +505,7 @@
     "rank": 6,
     "is_active": 1,
     "first_historical_data": "2013-08-04T18:50:00.000Z",
-    "last_historical_data": "2026-12-09T08:35:00.000Z",
+    "last_historical_data": "2026-12-09T08:45:00.000Z",
     "platform": null
    },
    {
@@ -516,7 +516,7 @@
     "rank": 2930,
     "is_active": 1,
     "first_historical_data": "2023-08-06T21:15:00.000Z",
-    "last_historical_data": "2026-12-09T08:35:00.000Z",
+    "last_historical_data": "2026-12-09T08:45:00.000Z",
     "platform": {
      "id": 1,
      "name": "Ethereum",
@@ -530,10 +530,10 @@
     "name": "XRP AI",
     "symbol": "XRP",
     "slug": "xrp-ai",
-    "rank": 6959,
+    "rank": 6953,
     "is_active": 1,
     "first_historical_data": "2025-09-24T07:00:00.000Z",
-    "last_historical_data": "2026-12-09T08:35:00.000Z",
+    "last_historical_data": "2026-12-09T08:45:00.000Z",
     "platform": {
      "id": 14,
      "name": "BNB Smart Chain (BEP20)",
@@ -544,10 +544,10 @@
    }
   ],
   "status": {
-   "timestamp": "2026-12-09T08:41:39.311Z",
+   "timestamp": "2026-12-09T08:47:55.812Z",
    "error_code": 0,
    "error_message": null,
-   "elapsed": 2,
+   "elapsed": 1,
    "credit_count": 0,
    "notice": null
   }
