@@ -12,7 +12,7 @@ export default function HomePage() {
       <main className="wrap home">
         <section className="home-hero">
           <h1>A receipt for a regular crypto buy.</h1>
-          <p>See what it would have given you in naira, and around the world.</p>
+          <p>See what it would have given you in your currency and profits.</p>
           <div className="actions">
             <Link className="enter" href="/receipt">Enter</Link>
             <Link className="quiet" href="/resources">Resources</Link>
